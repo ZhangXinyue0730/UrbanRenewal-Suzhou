@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/requirements*.txt
+!/run.py
+!/workflows/
+!/workflows/*.py
+!/tests/
+!/tests/*.py
+!/inputs.json
